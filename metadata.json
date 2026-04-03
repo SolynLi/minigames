@@ -1,0 +1,7 @@
+{
+  "name": "Bloom Gesture Game",
+  "description": "A magical hand-gesture game where you drop seeds and grow flowers with your hands. Designed for joy and motor training.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
